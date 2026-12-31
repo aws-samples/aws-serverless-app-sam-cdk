@@ -20,7 +20,7 @@
     "diff": "^9.0.0",
     "js-yaml": "^4.2.0",
     "serialize-javascript": "^7.0.5",
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.25",
     "glob": "^14.0.9"
   },
   "devDependencies": {
